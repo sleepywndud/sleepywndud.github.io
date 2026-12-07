@@ -1,7 +1,7 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 
-const SECONDARY_DARK = "#033dfc"
+const SECONDARY_DARK = "#03f8fc"
 const MAIN_FONT = "ChosunSm"
 const CODE_FONT = "BrassMono Code"
 
