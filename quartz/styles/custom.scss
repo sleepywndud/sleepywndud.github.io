@@ -482,6 +482,9 @@ body[data-slug="index"] {
       counter-increment: where-to;
       position: relative;
       display: flex;
+      flex-wrap: wrap;
+      // When the links don't fit beside the name, they wrap to a second line on the right.
+      justify-content: flex-end;
       align-items: baseline;
       gap: 0.35em;
       padding: 0.55rem 0;
@@ -546,6 +549,45 @@ body[data-slug="index"] {
           mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="22" viewBox="0 0 60 22"><path d="#{$arrow}" fill="none" stroke="black" stroke-width="2" stroke-linecap="round"/></svg>')
             no-repeat center / contain;
         }
+      }
+    }
+  }
+
+  // Laptops and up: two columns. Text and "where to?" on the left; sticky note and photo in
+  // their own column on the right, so nothing runs under them and there are no gaps.
+  @media all and (min-width: 1051px) {
+    & .center > article {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 250px;
+      column-gap: 3rem;
+      align-items: start;
+
+      & > * {
+        grid-column: 1;
+      }
+
+      // Grid items don't share margins, so drop the top margin between paragraphs
+      // to keep the same spacing as before.
+      & > p + p {
+        margin-top: 0;
+      }
+
+      & > .callout[data-callout="sticky"],
+      & > .callout[data-callout="polaroid"] {
+        grid-column: 2;
+        float: none;
+        margin: 1.5rem 0 0;
+        justify-self: center;
+      }
+
+      // Sticky note beside the welcome, photo beside the rest of the page.
+      & > .callout[data-callout="sticky"] {
+        grid-row: 1 / span 3;
+      }
+
+      & > .callout[data-callout="polaroid"] {
+        grid-row: 4 / span 20;
+        margin-top: 2.5rem;
       }
     }
   }
@@ -709,5 +751,23 @@ body[data-slug="index"] {
 
   & .callout[data-callout="polaroid"] img {
     border-color: var(--lightgray);
+  }
+}
+
+// Past Papers: practice and NZQA tables side by side, stacked on narrow screens.
+.paper-tables {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0 1.25rem;
+
+  & > .paper-table {
+    flex: 0 1 auto;
+    min-width: 0;
+
+    & .table-container > table {
+      margin: 0.5rem 0;
+      padding: 0;
+    }
   }
 }

@@ -14,8 +14,10 @@ title: Past Papers
 
 ## Scholarship 
 
-<details>
+<details id="93202-scholarship-calculus">
 <summary><b>93202: Scholarship Calculus </b></summary> 
+
+#### NZQA Past Papers
 
 | Year | Examination | Schedule |
 | :--- | :--- | :--- |
@@ -58,12 +60,28 @@ title: Past Papers
 
 ## Level 3
 
-[🎲 Random L3 Excellence Question](Random-L3.md) — pulls one at random out of Comp / Diff / Inte, with WBTS beside it.
+[Random NZQA L3 Excellence Question Puller](Random-L3.md)
 
-<details>
+<details id="91577-complex-numbers">
 <summary><b>91577: <span style="opacity: 80%">Comp</span>lex Numbers</b></summary>
 
-[Collated Excellence Questions for 91577 Complex Numbers](Past-Papers/L3/Complex-Numbers/91577-excellence(2013~2025).pdf)
+[Collated NZQA Excellence Questions for 91577 Complex Numbers](Past-Papers/L3/Complex-Numbers/91577-excellence(2013~2025).pdf)
+
+<div class="paper-tables">
+<div class="paper-table">
+
+#### Practice Papers
+
+| Practice | Questions | Answers |
+| :--- | :--- | :--- |
+| Achieved | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Complex%20Numbers/91577-practice-achieved.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Complex%20Numbers/91577-practice-achieved-answers.pdf) |
+| Merit | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Complex%20Numbers/91577-practice-merit.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Complex%20Numbers/91577-practice-merit-answers.pdf) |
+| Excellence | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Complex%20Numbers/91577-practice-excellence.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Complex%20Numbers/91577-practice-excellence-answers.pdf) |
+
+</div>
+<div class="paper-table">
+
+#### NZQA Past Papers
 
 | Year | Examination | Schedule |
 | :--- | :--- | :--- |
@@ -81,12 +99,31 @@ title: Past Papers
 | 2014 | [Assessment](Past-Papers/L3/Complex-Numbers/Assessment/2014.pdf) | [Answers](Past-Papers/L3/Complex-Numbers/Answers/2014.pdf) |
 | 2013 | [Assessment](Past-Papers/L3/Complex-Numbers/Assessment/2013.pdf) | [Answers](Past-Papers/L3/Complex-Numbers/Answers/2013.pdf) |
 
+</div>
+</div>
+
 </details>
 
-<details>
+<details id="91578-differentiation">
 <summary><b>91578: <span style="opacity: 80%">Diff</span>erentiation</b></summary>
 
-[Collated Excellence Questions for 91578 Differentiation](Past-Papers/L3/Differentiation/91578-excellence(2013~2025).pdf)
+[Collated NZQA Excellence Questions for 91578 Differentiation](Past-Papers/L3/Differentiation/91578-excellence(2013~2025).pdf)
+
+<div class="paper-tables">
+<div class="paper-table">
+
+#### Practice Papers
+
+| Practice | Questions | Answers |
+| :--- | :--- | :--- |
+| Achieved | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Differentiation/91578-practice-achieved.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Differentiation/91578-practice-achieved-answers.pdf) |
+| Merit | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Differentiation/91578-practice-merit.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Differentiation/91578-practice-merit-answers.pdf) |
+| Excellence | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Differentiation/91578-practice-excellence.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Differentiation/91578-practice-excellence-answers.pdf) |
+
+</div>
+<div class="paper-table">
+
+#### NZQA Past Papers
 
 | Year | Examination | Schedule |
 | :--- | :--- | :--- |
@@ -104,12 +141,31 @@ title: Past Papers
 | 2014 | [Assessment](Past-Papers/L3/Differentiation/Assessment/2014.pdf) | [Answers](Past-Papers/L3/Differentiation/Answers/2014.pdf) |
 | 2013 | [Assessment](Past-Papers/L3/Differentiation/Assessment/2013.pdf) | [Answers](Past-Papers/L3/Differentiation/Answers/2013.pdf) |
 
+</div>
+</div>
+
 </details>
 
-<details>
+<details id="91579-integration">
 <summary><b>91579: <span style="opacity: 80%">Inte</span>gration</b></summary>
 
-[Collated Excellence Questions for 91579 Integration](Past-Papers/L3/Integration/91579-excellence(2013~2025).pdf)
+[Collated NZQA Excellence Questions for 91579 Integration](Past-Papers/L3/Integration/91579-excellence(2013~2025).pdf)
+
+<div class="paper-tables">
+<div class="paper-table">
+
+#### Practice Papers
+
+| Practice | Questions | Answers |
+| :--- | :--- | :--- |
+| Achieved | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Integration/91579-practice-achieved.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Integration/91579-practice-achieved-answers.pdf) |
+| Merit | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Integration/91579-practice-merit.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Integration/91579-practice-merit-answers.pdf) |
+| Excellence | [Questions](Mathematics/Resources/Practice%20Papers/L3%20Integration/91579-practice-excellence.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L3%20Integration/91579-practice-excellence-answers.pdf) |
+
+</div>
+<div class="paper-table">
+
+#### NZQA Past Papers
 
 | Year | Examination | Schedule |
 | :--- | :--- | :--- |
@@ -127,6 +183,9 @@ title: Past Papers
 | 2014 | [Assessment](Past-Papers/L3/Integration/Assessment/2014.pdf) | [Answers](Past-Papers/L3/Integration/Answers/2014.pdf) |
 | 2013 | [Assessment](Past-Papers/L3/Integration/Assessment/2013.pdf) | [Answers](Past-Papers/L3/Integration/Answers/2013.pdf) |
 
+</div>
+</div>
+
 </details>
 <details>
 <summary style="opacity: 0%">NZAMT</summary>
@@ -137,13 +196,26 @@ title: Past Papers
 
 ## Level 2
 
-<details>
+<details id="91261-algebra">
 <summary><b>91261 Algebra</b></summary>
 
-[Collated Excellence Questions for 91261 Algebra](Past-Papers/L2/Algebra/91261-excellence(2012~2025).pdf)
+[Collated NZQA Excellence Questions for 91261 Algebra](Past-Papers/L2/Algebra/91261-excellence(2012~2025).pdf)
 
-[Practice Excellence Questions for 91261 Algebra](Past-Papers/L2/Algebra/91261-practice-excellence.pdf) · [Answers](Past-Papers/L2/Algebra/91261-practice-excellence-answers.pdf)\
-↳ Confused about the different bases of logarithms? Check out [this note](Mathematics/Level%202/L2%20Algebra/Logarithms/Logarithms%20(Extended).md)!
+<div class="paper-tables">
+<div class="paper-table">
+
+#### Practice Papers
+
+| Practice | Questions | Answers |
+| :--- | :--- | :--- |
+| Achieved | [Questions](Mathematics/Resources/Practice%20Papers/L2%20Algebra/91261-practice-achieved.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L2%20Algebra/91261-practice-achieved-answers.pdf) |
+| Merit | [Questions](Mathematics/Resources/Practice%20Papers/L2%20Algebra/91261-practice-merit.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L2%20Algebra/91261-practice-merit-answers.pdf) |
+| Excellence | [Questions](Mathematics/Resources/Practice%20Papers/L2%20Algebra/91261-practice-excellence.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L2%20Algebra/91261-practice-excellence-answers.pdf) |
+
+</div>
+<div class="paper-table">
+
+#### NZQA Past Papers
 
 | Year | Examination | Schedule |
 | :--- | :--- | :--- |
@@ -162,14 +234,31 @@ title: Past Papers
 | 2013 | [Assessment](Past-Papers/L2/Algebra/Assessment/2013.pdf) | [Answers](Past-Papers/L2/Algebra/Answers/2013.pdf) |
 | 2012 | [Assessment](Past-Papers/L2/Algebra/Assessment/2012.pdf) | [Answers](Past-Papers/L2/Algebra/Answers/2012.pdf) |
 
+</div>
+</div>
+
 </details>
 
-<details>
+<details id="91262-calculus">
 <summary><b>91262 Calculus</b></summary>
 
-[Collated Excellence Questions for 91262 Calculus](Past-Papers/L2/Calculus/91262-excellence(2012~2025).pdf)
+[Collated NZQA Excellence Questions for 91262 Calculus](Past-Papers/L2/Calculus/91262-excellence(2012~2025).pdf)
 
-[Practice Excellence Questions for 91262 Calculus](Past-Papers/L2/Calculus/91262-practice-excellence.pdf) · [Answers](Past-Papers/L2/Calculus/91262-practice-excellence-answers.pdf)
+<div class="paper-tables">
+<div class="paper-table">
+
+#### Practice Papers
+
+| Practice | Questions | Answers |
+| :--- | :--- | :--- |
+| Achieved | [Questions](Mathematics/Resources/Practice%20Papers/L2%20Calculus/91262-practice-achieved.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L2%20Calculus/91262-practice-achieved-answers.pdf) |
+| Merit | [Questions](Mathematics/Resources/Practice%20Papers/L2%20Calculus/91262-practice-merit.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L2%20Calculus/91262-practice-merit-answers.pdf) |
+| Excellence | [Questions](Mathematics/Resources/Practice%20Papers/L2%20Calculus/91262-practice-excellence.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L2%20Calculus/91262-practice-excellence-answers.pdf) |
+
+</div>
+<div class="paper-table">
+
+#### NZQA Past Papers
 
 | Year | Examination | Schedule |
 | :--- | :--- | :--- |
@@ -188,21 +277,39 @@ title: Past Papers
 | 2013 | [Assessment](Past-Papers/L2/Calculus/Assessment/2013.pdf) | [Answers](Past-Papers/L2/Calculus/Answers/2013.pdf) |
 | 2012 | [Assessment](Past-Papers/L2/Calculus/Assessment/2012.pdf) | [Answers](Past-Papers/L2/Calculus/Answers/2012.pdf) |
 
+</div>
+</div>
+
 </details>
 
 ---
 
 ## Level 1
 
-<details>
+<details id="91947-mathematical-reasoning">
 <summary><b>91947: Mathematical Reasoning </b></summary>
 
-[Practice Excellence Questions for 91947 Mathematical Reasoning](Past-Papers/L1/Mathematical-Reasoning/91947-practice-excellence.pdf) · [Answers](Past-Papers/L1/Mathematical-Reasoning/91947-practice-excellence-answers.pdf)
+<div class="paper-tables">
+<div class="paper-table">
+
+#### Practice Papers
+
+| Practice | Questions | Answers |
+| :--- | :--- | :--- |
+| Excellence | [Questions](Mathematics/Resources/Practice%20Papers/L1%20Reasoning/91947-practice-excellence.pdf) | [Answers](Mathematics/Resources/Practice%20Papers/L1%20Reasoning/91947-practice-excellence-answers.pdf) |
+
+</div>
+<div class="paper-table">
+
+#### NZQA Past Papers
 
 | Year | Examination | Schedule |
 | :--- | :--- | :--- |
 | 2025 | [Assessment](Past-Papers/L1/Mathematical-Reasoning/Assessment/2025.pdf) | [Answers](Past-Papers/L1/Mathematical-Reasoning/Answers/2025.pdf) |
 | 2024 | [Assessment](Past-Papers/L1/Mathematical-Reasoning/Assessment/2024.pdf) | [Answers](Past-Papers/L1/Mathematical-Reasoning/Answers/2024.pdf) |
 | 2023 (Pilot) | [Assessment](Past-Papers/L1/Mathematical-Reasoning/Assessment/2023.pdf) | [Answers](Past-Papers/L1/Mathematical-Reasoning/Answers/2023.pdf) |
+
+</div>
+</div>
 
 </details>

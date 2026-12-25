@@ -29,7 +29,6 @@ export default ((_opts?: unknown) => {
             </tr>
           </tbody>
         </table>
-        <img src="/images/banner-n.png" alt="" class="footer-banner" />
         <blockquote>
           <strong>
             ALL CONTENT CREATED BY JUYOUNG PARK IN THIS WEBSITE ARE LICENSED UNDER THE{" "}

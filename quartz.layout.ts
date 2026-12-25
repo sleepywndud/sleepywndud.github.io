@@ -23,25 +23,10 @@ export const sharedPageComponents: SharedLayout = {
     homeOnly(Component.Announcements()),
   ],
   afterBody: [
-    Component.PaperTracker(),
     Component.PrintMode(),
+    Component.OpenOnHash(),
     Component.PdfViewer(),
     Component.RandomQuestion(),
-    // A doodle peeks up at the bottom of long pages (not on the homepage).
-    notHome(
-      Component.DoodlePeek({
-        says: [
-          "you made it! ✿",
-          "well done!",
-          "nice reading!",
-          "proud of you ♡",
-          "take a break, you earned it",
-          "one step closer!",
-          "don't forget to rest",
-          "you're doing amazing",
-        ],
-      }),
-    ),
   ],
   footer: Component.Footer(),
 }
@@ -49,7 +34,7 @@ export const sharedPageComponents: SharedLayout = {
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
-    homeOnly(Component.HomeBanner()),
+    homeOnly(Component.FormulaBanner()),
     notHome(Component.Breadcrumbs()),
     notHome(Component.ArticleTitle()),
     notHome(Component.ContentMeta()),

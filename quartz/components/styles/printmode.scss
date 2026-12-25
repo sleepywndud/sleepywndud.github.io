@@ -31,18 +31,6 @@
     padding: 0 !important;
   }
 
-  // Past-paper tables: drop the tracker's checkbox column and progress badges.
-  .paper-table th:last-child,
-  .paper-table td:last-child,
-  .paper-progress {
-    display: none !important;
-  }
-
-  .paper-table tr.paper-done td {
-    opacity: 1 !important;
-    text-decoration: none !important;
-  }
-
   // Links print as normal text.
   a,
   a.internal {

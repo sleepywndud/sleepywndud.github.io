@@ -23,17 +23,16 @@ import Breadcrumbs from "./Breadcrumbs"
 import Comments from "./Comments"
 import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
-import PaperTracker from "./PaperTracker"
 import ExamCountdown from "./ExamCountdown"
+import OpenOnHash from "./OpenOnHash"
 import Announcements from "./Announcements"
 import PrintMode from "./PrintMode"
 import Screensaver from "./Screensaver"
 import WbtsSplit from "./WbtsSplit"
 import PdfViewer from "./PdfViewer"
 import RandomQuestion from "./RandomQuestion"
-import HomeBanner from "./HomeBanner"
 import HomeMenu from "./HomeMenu"
-import DoodlePeek from "./DoodlePeek"
+import FormulaBanner from "./FormulaBanner"
 
 export {
   ArticleTitle,
@@ -61,15 +60,14 @@ export {
   Comments,
   Flex,
   ConditionalRender,
-  PaperTracker,
   ExamCountdown,
+  OpenOnHash,
   Announcements,
   PrintMode,
   Screensaver,
   WbtsSplit,
   PdfViewer,
   RandomQuestion,
-  HomeBanner,
   HomeMenu,
-  DoodlePeek,
+  FormulaBanner,
 }
